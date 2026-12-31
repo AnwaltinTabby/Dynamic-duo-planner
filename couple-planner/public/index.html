@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>2027 Dynamic Duo Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="authScreen" class="auth-screen">
+    <div class="auth-card">
+      <p class="eyebrow">Two people · one year</p>
+      <h1>2027 Dynamic Duo Planner</h1>
+      <p class="script">Plan the year together, keep a few pages just for you.</p>
+      <div id="setupForm" class="hidden">
+        <label>Dynamic duo name<input id="coupleName" type="text" placeholder="Our 2027" /></label>
+        <div class="split">
+          <label>First person<input id="user1Name" type="text" placeholder="First name" /></label>
+          <label>Second person<input id="user2Name" type="text" placeholder="Second name" /></label>
+        </div>
+        <label>Common password<input id="setupPass" type="password" placeholder="At least 4 characters" /></label>
+        <button id="setupBtn" class="btn primary" type="button">Create our planner</button>
+      </div>
+      <div id="loginForm" class="hidden">
+        <label>Dynamic duo name<input id="loginCoupleName" type="text" readonly /></label>
+        <p class="login-who">Who is opening the planner?</p>
+        <div id="loginPeople" class="login-people"></div>
+        <input id="loginName" type="hidden" />
+        <label>Common password<input id="loginPass" type="password" autocomplete="current-password" /></label>
+        <button id="loginBtn" class="btn primary" type="button">Open our planner</button>
+      </div>
+      <p id="authError" class="error hidden"></p>
+    </div>
+  </div>
+
+  <div id="appShell" class="app-shell hidden">
+    <header class="mobile-header">
+      <div>
+        <strong>2027 Planner</strong>
+        <span id="mobileWho"></span>
+      </div>
+      <button id="menuBtn" class="btn ghost" type="button">Menu</button>
+    </header>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <span class="star">✦</span>
+        <div>
+          <h1>2027 Vision</h1>
+          <p class="script" id="coupleLabel">& Life Planner</p>
+        </div>
+      </div>
+      <div class="who-card">
+        <p id="whoami">Signed in</p>
+        <p id="saveStatus" class="save-status">Saved</p>
+      </div>
+      <nav id="nav" class="nav"></nav>
+      <button id="logoutBtn" class="btn ghost full" type="button">Log out</button>
+    </aside>
+
+    <main id="main" class="main"></main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

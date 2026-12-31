@@ -1,0 +1,200 @@
+{
+  "setupComplete": true,
+  "coupleName": "Tabasamu",
+  "users": [
+    {
+      "id": "user1",
+      "name": "Tabby",
+      "passwordHash": "aa16105e30e4d2c6ecab13a366b4a1e7:8d15bf759a4df840e6bd8dd79f3b5a1cc7574f765f177db014c19b5fd2b2f5050597306825727879303a255c64eb69eb8213e7f1c14de44304c15246816d7b2c"
+    },
+    {
+      "id": "user2",
+      "name": "Sam",
+      "passwordHash": "d073716499cba3bdce578d2426fa2498:d486df019df3925af203d81b917c46b8a2fbcd02c2cb56f82ac80cb0cf0b156947652fa074ba85aa1836db5880d4f0f09297a6d964551e8bedd2b97ea044340f"
+    }
+  ],
+  "sessions": {
+    "5f6d7a0acde35818abbdaa38b8e12e3ea17337f475e75210": {
+      "userId": "user2",
+      "expiresAt": 1801142744608
+    }
+  },
+  "private": {
+    "user1": {
+      "inputs": {},
+      "preJan": {
+        "0": false
+      },
+      "reset12": {
+        "0": true
+      },
+      "habitCadence": {},
+      "selectedWords": [
+        "adventurous"
+      ],
+      "wordActions": {},
+      "auditRows": [
+        {
+          "wins": "",
+          "challenges": "",
+          "lessons": ""
+        },
+        {
+          "wins": "",
+          "challenges": "",
+          "lessons": ""
+        },
+        {
+          "wins": "",
+          "challenges": "",
+          "lessons": ""
+        },
+        {
+          "wins": "",
+          "challenges": "",
+          "lessons": ""
+        }
+      ],
+      "timeWasted": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "timeInvested": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "reflections": {},
+      "letter": {
+        "now": "",
+        "hope": "",
+        "forget": "",
+        "body": "",
+        "extra": ""
+      },
+      "visionBoard": []
+    },
+    "user2": {}
+  },
+  "shared": {
+    "coupleLeaving": {
+      "0": false
+    },
+    "coupleCalendar": {},
+    "coupleActiveArea": "Finances & Wealth Building",
+    "coupleStrategies": {
+      "Family & Lifestyle": {
+        "what": "Create  time",
+        "how": "vacations",
+        "when": "monthly",
+        "reward": "cake",
+        "why": "intentional",
+        "who": "sam",
+        "checkin": "monthly"
+      }
+    },
+    "coupleNotes": {},
+    "datesDone": {
+      "21": true,
+      "48": false
+    },
+    "events": [
+      {
+        "id": "07db4562-1a1f-4bad-90c3-4070839adc2d",
+        "date": "2027-01-05",
+        "title": "Talanta stadium match",
+        "owner": "Sam",
+        "notes": ""
+      }
+    ],
+    "weekly": {
+      "2026-W53": {
+        "highlights": "",
+        "ratings": {
+          "Communication": 4,
+          "Quality Time": 3,
+          "Trust & Respect": 2,
+          "Support & Encouragement": 4,
+          "Emotional Connection": 4,
+          "Working Toward Goals Together": 4,
+          "Fun & Playfulness": 3
+        },
+        "appreciateMe": "",
+        "appreciateYou": "",
+        "bothering": "",
+        "betterMe": "",
+        "betterYou": "",
+        "focus": "",
+        "lookForward": "",
+        "promise": ""
+      }
+    },
+    "monthly": {},
+    "monthSlots": {},
+    "dateNights": {},
+    "sharedLetter": {
+      "body": "",
+      "sealed": true
+    },
+    "updatedAt": "2026-12-29T13:26:07.771Z",
+    "updatedBy": "Sam",
+    "coupleLeavingItems": [
+      {
+        "id": "leave-0",
+        "text": "Avoiding difficult conversations.",
+        "done": false
+      },
+      {
+        "id": "leave-1",
+        "text": "Putting your relationship last.",
+        "done": false
+      },
+      {
+        "id": "leave-2",
+        "text": "Keeping score.",
+        "done": false
+      },
+      {
+        "id": "leave-3",
+        "text": "Making assumptions instead of communicating.",
+        "done": false
+      },
+      {
+        "id": "leave-4",
+        "text": "Making commitments without following through.",
+        "done": false
+      }
+    ],
+    "coupleCalendarItems": [
+      {
+        "id": "cal-0",
+        "text": "Date nights: Every other Friday.",
+        "done": false
+      },
+      {
+        "id": "cal-1",
+        "text": "Financial review: First Sunday of each month.",
+        "done": false
+      },
+      {
+        "id": "cal-2",
+        "text": "Family activities: Once a month.",
+        "done": false
+      },
+      {
+        "id": "cal-3",
+        "text": "Goal check-ins: Every quarter.",
+        "done": false
+      },
+      {
+        "id": "cal-4",
+        "text": "Annual strategic planning: Every December.",
+        "done": false
+      }
+    ],
+    "dateIdeaTexts": {}
+  }
+}
